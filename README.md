@@ -7,7 +7,7 @@ I build full-stack web apps, developer tools, small ML models from scratch, and 
 ## 🛠️ Tech I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,pytorch,react,nextjs,nodejs,fastapi,postgres,docker,php,wordpress,vscode,git&perline=14" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,pytorch,react,nextjs,nestjs,nodejs,fastapi,postgres,docker,php,wordpress,vscode,git&perline=15" alt="Tech stack" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
