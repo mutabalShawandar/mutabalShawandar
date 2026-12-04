@@ -4,6 +4,8 @@ Software engineering student focused on **machine learning**, working as a **ful
 
 I build full-stack apps, developer tools, and sometimes small ML models from scratch.
 
+⚡ I've invested a lot of time in building an **AI-assisted workflow** with tools like **Claude Code**, and it has significantly boosted my productivity: I ship faster, review more carefully, and take on bigger projects on my own.
+
 ## 🛠️ Tech I work with
 
 <p>
@@ -20,10 +22,10 @@ I build full-stack apps, developer tools, and sometimes small ML models from scr
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**tlm-code-refactoring**](https://github.com/mutabalShawandar/tlm-code-refactoring) | A tiny (<10M params) encoder-decoder transformer built from scratch to refactor Python: rename, simplify, deduplicate, remove dead code, extract method. 🎓 *My bachelor's thesis (Bachelorarbeit).* | Python · Jupyter |
-| [**vibe-review**](https://github.com/mutabalShawandar/vibe-review) | VS Code extension that draws a live dependency diagram of your git changes, to guide reviews of AI-generated code. | TypeScript · VS Code API |
-| [**hiba-and-nalshou**](https://github.com/mutabalShawandar/hiba-and-nalshou) | Pixel-art platformer about a girl and her Golden Retriever travelling from Damascus to Malta. For Android and the web. | Phaser · TypeScript · Capacitor |
 | [**cloudflare-workers-ai**](https://github.com/mutabalShawandar/cloudflare-workers-ai) | Free AI image generation plugin for OhMyGame: FLUX on Cloudflare Workers AI, no GPU or paid key needed. | TypeScript · Cloudflare |
+| [**vibe-review**](https://github.com/mutabalShawandar/vibe-review) | VS Code extension that draws a live dependency diagram of your git changes, to guide reviews of AI-generated code. | TypeScript · VS Code API |
+| [**tlm-code-refactoring**](https://github.com/mutabalShawandar/tlm-code-refactoring) | A tiny (<10M params) encoder-decoder transformer built from scratch to refactor Python: rename, simplify, deduplicate, remove dead code, extract method. 🎓 *My bachelor's thesis (Bachelorarbeit).* | Python · Jupyter |
+| [**hiba-and-nalshou**](https://github.com/mutabalShawandar/hiba-and-nalshou) | Pixel-art platformer about a girl and her Golden Retriever travelling from Damascus to Malta. For Android and the web. | Phaser · TypeScript · Capacitor |
 | [**wg-swiper**](https://github.com/mutabalShawandar/wg-swiper) | Tinder-style app for finding flatmates (WG) in Germany. | Web |
 | [**open-pulse**](https://github.com/mutabalShawandar/open-pulse) | Self-hosted survey platform: reusable surveys, public links, email campaigns, anonymous responses, analytics export to PDF and Excel. One `docker compose up`. | Next.js · FastAPI · PostgreSQL |
 
