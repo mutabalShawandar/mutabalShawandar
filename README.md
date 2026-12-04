@@ -1,6 +1,6 @@
 # Hi, I'm Omar 👋
 
-Software engineering student focused on **machine learning**, working as a **full-stack engineer** by day. Based in Germany 🇩🇪.
+Software engineering student focused on **machine learning**, working as a **full-stack engineer in part time** by day. Based in Germany 🇩🇪.
 
 I build full-stack apps, developer tools, and sometimes small ML models from scratch.
 
