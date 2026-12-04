@@ -2,7 +2,7 @@
 
 Software engineering student focused on **machine learning**, working as a **full-stack engineer** by day. Based in Germany 🇩🇪.
 
-I build full-stack web apps, developer tools, small ML models from scratch, and the occasional game.
+I build full-stack apps, developer tools, and sometimes small ML models from scratch.
 
 ## 🛠️ Tech I work with
 
