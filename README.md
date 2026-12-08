@@ -1,6 +1,6 @@
 # Hi, I'm Omar 👋
 
-Software engineering student focused on **machine learning**, working as a **full-stack engineer in part time** by day. Based in Germany 🇩🇪.
+Software engineering student, working as a **full-stack engineer in part time** by day. Based in Germany 🇩🇪.
 
 I build full-stack apps, developer tools, and sometimes small ML models from scratch.
 
@@ -31,7 +31,7 @@ I build full-stack apps, developer tools, and sometimes small ML models from scr
 
 ## 🌱 Currently
 
-- Finishing my degree in software engineering (focus on ML)
+- Finishing my degree in software engineering 
 - Working on [vibe-review](https://github.com/mutabalShawandar/vibe-review), a VS Code extension for reviewing AI-generated code
 - Working on [wg-swiper](https://github.com/mutabalShawandar/wg-swiper), a Tinder-style flatmate finder for Germany
 
