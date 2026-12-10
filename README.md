@@ -1,6 +1,6 @@
 # Hi, I'm Omar 👋
 
-Software engineering student, working as a **full-stack engineer in part time** by day. Based in Germany 🇩🇪.
+Software engineering student, working as a **full-stack engineer in part time** at [**Black on White**](https://github.com/Black-on-White) by day. Based in Germany 🇩🇪.
 
 I build full-stack apps, developer tools, and sometimes small ML models from scratch.
 
